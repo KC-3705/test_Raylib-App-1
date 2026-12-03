@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/AxeGame.dir/link.d CMakeFiles/AxeGame.dir/src/main.cpp.o CMakeFiles/AxeGame.dir/src/input.cpp.o CMakeFiles/AxeGame.dir/src/data.cpp.o -o AxeGame  -lraylib
