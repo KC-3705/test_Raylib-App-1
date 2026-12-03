@@ -1,0 +1,3 @@
+/home/kc-xeon/Documents/Programing/Cpp/raylib-AxeGame/build/CMakeFiles/AxeGame.dir
+/home/kc-xeon/Documents/Programing/Cpp/raylib-AxeGame/build/CMakeFiles/edit_cache.dir
+/home/kc-xeon/Documents/Programing/Cpp/raylib-AxeGame/build/CMakeFiles/rebuild_cache.dir
